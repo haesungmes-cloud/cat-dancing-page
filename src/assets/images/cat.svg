@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Cat Body -->
+  <ellipse cx="100" cy="130" rx="50" ry="40" fill="#FF9F43"/>
+
+  <!-- Cat Head -->
+  <circle cx="100" cy="70" r="40" fill="#FF9F43"/>
+
+  <!-- Left Ear -->
+  <polygon points="65,45 75,10 90,40" fill="#FF9F43"/>
+  <polygon points="70,40 78,20 85,38" fill="#FFB6C1"/>
+
+  <!-- Right Ear -->
+  <polygon points="135,45 125,10 110,40" fill="#FF9F43"/>
+  <polygon points="130,40 122,20 115,38" fill="#FFB6C1"/>
+
+  <!-- Left Eye -->
+  <ellipse cx="82" cy="65" rx="10" ry="12" fill="white"/>
+  <circle cx="84" cy="67" r="6" fill="#2C3E50"/>
+  <circle cx="86" cy="65" r="2" fill="white"/>
+
+  <!-- Right Eye -->
+  <ellipse cx="118" cy="65" rx="10" ry="12" fill="white"/>
+  <circle cx="116" cy="67" r="6" fill="#2C3E50"/>
+  <circle cx="114" cy="65" r="2" fill="white"/>
+
+  <!-- Nose -->
+  <polygon points="100,78 95,85 105,85" fill="#E17055"/>
+
+  <!-- Mouth -->
+  <path d="M95,88 Q100,95 105,88" stroke="#2C3E50" stroke-width="2" fill="none"/>
+  <path d="M90,88 Q95,92 100,88" stroke="#2C3E50" stroke-width="1.5" fill="none"/>
+  <path d="M100,88 Q105,92 110,88" stroke="#2C3E50" stroke-width="1.5" fill="none"/>
+
+  <!-- Whiskers -->
+  <line x1="55" y1="75" x2="75" y2="80" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="55" y1="85" x2="75" y2="85" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="55" y1="95" x2="75" y2="90" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="145" y1="75" x2="125" y2="80" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="145" y1="85" x2="125" y2="85" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="145" y1="95" x2="125" y2="90" stroke="#2C3E50" stroke-width="1.5"/>
+
+  <!-- Left Arm -->
+  <ellipse cx="55" cy="130" rx="12" ry="25" fill="#FF9F43"/>
+
+  <!-- Right Arm -->
+  <ellipse cx="145" cy="130" rx="12" ry="25" fill="#FF9F43"/>
+
+  <!-- Left Leg -->
+  <ellipse cx="75" cy="165" rx="15" ry="12" fill="#FF9F43"/>
+
+  <!-- Right Leg -->
+  <ellipse cx="125" cy="165" rx="15" ry="12" fill="#FF9F43"/>
+
+  <!-- Tail -->
+  <path d="M150,140 Q180,120 175,150 Q170,180 160,160" stroke="#FF9F43" stroke-width="12" fill="none" stroke-linecap="round"/>
+
+  <!-- Belly -->
+  <ellipse cx="100" cy="135" rx="25" ry="20" fill="#FFEAA7"/>
+
+  <!-- Cheek blush -->
+  <ellipse cx="70" cy="80" rx="8" ry="5" fill="#FFB6C1" opacity="0.6"/>
+  <ellipse cx="130" cy="80" rx="8" ry="5" fill="#FFB6C1" opacity="0.6"/>
+</svg>
